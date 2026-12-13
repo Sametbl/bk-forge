@@ -1,0 +1,7 @@
++ MARS boot mode: I2C EEPROM
++ MARS bootloader error: I2C EEPROM no response
++ MARS bootloader fallback: UART loader
++ MARS bootloader ready: send 20-byte header and payload
+! jumping to entry address
+! PASS
+! success

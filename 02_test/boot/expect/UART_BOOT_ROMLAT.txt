@@ -1,0 +1,9 @@
++ MARS bootloader ready: send 20-byte header and payload
++ MARS bootloader success: payload received and CRC-32 passed
++ MARS bootloader command: type execute or verify
++ MARS bootloader execute: jumping to entry address
++ UART-BOOT: PASS boot_mode=0 crc32=0x4f8c51fb
+! MARS boot mode
+! error
+! fallback
+! loaded from

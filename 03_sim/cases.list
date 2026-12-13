@@ -1,0 +1,98 @@
+LOAD_STORE|S|+define+ISA_TEST_LOAD_STORE +PROGRAMFILE=@TESTS@/isa/base_integer/load_store/build/load_store_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/load_store/build/load_store.trace
+ATOMIC_AMO|S|+define+ISA_TEST_ATOMIC_AMO +PROGRAMFILE=@TESTS@/isa/a_extension/amo/build/amo_1b.hex +TRACEFILE=@TESTS@/isa/a_extension/amo/build/amo.trace
+ATOMIC_LR_SC|S|+define+ISA_TEST_ATOMIC_LR_SC +PROGRAMFILE=@TESTS@/isa/a_extension/lr_sc/build/lr_sc_1b.hex +TRACEFILE=@TESTS@/isa/a_extension/lr_sc/build/lr_sc.trace
+COMPRESS_BRANCH|S|+define+ISA_TEST_COMPRESS_BRANCH +PROGRAMFILE=@TESTS@/isa/c_extension/c_branch/build/c_branch_1b.hex +TRACEFILE=@TESTS@/isa/c_extension/c_branch/build/c_branch.trace
+FLOAT_LOAD_STORE|S|+define+ISA_TEST_FLOAT_LOAD_STORE +PROGRAMFILE=@TESTS@/isa/f_extension/float_load_store/build/float_load_store_1b.hex +TRACEFILE=@TESTS@/isa/f_extension/float_load_store/build/float_load_store.trace
+RV32IMC|S|+define+ISA_TEST_RV32IMC +PROGRAMFILE=@TESTS@/isa/application/rv32imc/build/rv32imc_1b.hex +TRACEFILE=@TESTS@/isa/application/rv32imc/build/rv32imc.trace
+RAND_PAIRS|S|+define+ISA_TEST_RAND_PAIRS +PROGRAMFILE=@TESTS@/isa/random/rand_pairs/build/rand_pairs_1b.hex +TRACEFILE=@TESTS@/isa/random/rand_pairs/build/rand_pairs.trace
+RAND_PAIRS_RAND|S|+define+ISA_TEST_RAND_PAIRS +define+TB_MEM_LATENCY_MAX=12 +define+TB_MEM_LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/isa/random/rand_pairs/build/rand_pairs_1b.hex +TRACEFILE=@TESTS@/isa/random/rand_pairs/build/rand_pairs.trace
+ZICSR|S|+define+ISA_TEST_ZICSR +PROGRAMFILE=@TESTS@/isa/zicsr_extension/build/zicsr_1b.hex +TRACEFILE=@TESTS@/isa/zicsr_extension/build/zicsr.trace
+WRONG_PATH|S|+define+ISA_TEST_WRONG_PATH +define+RUNTIME_CYCLES=200000 +PROGRAMFILE=@TESTS@/isa/speculation/wrong_path/build/wrong_path_1b.hex
+FENCE_I_SMC|C|+define+C_TEST_FENCE_I_SMC +PROGRAMFILE=@TESTS@/c_programs/fence_i_smc/build/fence_i_smc_1b.hex
+FIBONACCI|C|+define+C_TEST_FIBONACCI +PROGRAMFILE=@TESTS@/c_programs/fibonacci/build/fibonacci_1b.hex
+CACHE_THRASH_JUMP|C|+define+C_TEST_CACHE_THRASH_JUMP +PROGRAMFILE=@TESTS@/c_programs/cache_thrash_jump/build/cache_thrash_jump_1b.hex
+PRECISE_FAULT|C|+define+C_TEST_PRECISE_FAULT +PROGRAMFILE=@TESTS@/c_programs/precise_fault/build/precise_fault_1b.hex
+DEVICE_FAULT|C|+define+C_TEST_DEVICE_FAULT +define+DEVICE_WINDOW_EXPECT=18 +PROGRAMFILE=@TESTS@/c_programs/device_fault/build/device_fault_1b.hex
+DEV_ERROR_OPS|C|+define+C_TEST_DEV_ERROR_OPS +PROGRAMFILE=@TESTS@/c_programs/dev_error_ops/build/dev_error_ops_1b.hex
+WRONG_PATH_DEVICE|C|+define+C_TEST_WRONG_PATH_DEVICE +define+DEVICE_WINDOW_EXPECT=844 +PROGRAMFILE=@TESTS@/c_programs/wrong_path_device/build/wrong_path_device_1b.hex
+WRONG_PATH_DEVICE_RAND|C|+define+C_TEST_WRONG_PATH_DEVICE +define+DEVICE_WINDOW_EXPECT=844 +define+TB_MEM_LATENCY_MAX=12 +define+TB_MEM_LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/c_programs/wrong_path_device/build/wrong_path_device_1b.hex
+IRQ_PAIRS|C|+define+C_TEST_IRQ_PAIRS +PROGRAMFILE=@TESTS@/c_programs/irq_pairs/build/irq_pairs_1b.hex
+IRQ_PAIRS_RAND|C|+define+C_TEST_IRQ_PAIRS +define+TB_MEM_LATENCY_MAX=12 +define+TB_MEM_LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/c_programs/irq_pairs/build/irq_pairs_1b.hex
+PERIPH_X4|C|+define+C_TEST_PERIPH_X4 +PROGRAMFILE=@TESTS@/c_programs/periph_x4/build/periph_x4_1b.hex
+PERIPH_MAP|C|+define+C_TEST_PERIPH_MAP +PROGRAMFILE=@TESTS@/c_programs/periph_map/build/periph_map_1b.hex
+CRC_HW|C|+define+C_TEST_CRC_HW +PROGRAMFILE=@TESTS@/c_programs/crc_hw/build/crc_hw_1b.hex
+DMA_SOC|C|+define+C_TEST_DMA_SOC +PROGRAMFILE=@TESTS@/c_programs/dma_soc/build/dma_soc_1b.hex
+DMA_SOC_RAND|C|+define+C_TEST_DMA_SOC +define+TB_MEM_LATENCY_MAX=12 +define+TB_MEM_LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/c_programs/dma_soc/build/dma_soc_1b.hex
+DMA_CONC|C|+define+C_TEST_DMA_CONC +define+RUNTIME_CYCLES=6000000 +PROGRAMFILE=@TESTS@/c_programs/dma_conc/build/dma_conc_1b.hex
+PMU_CHECK_M|C|+define+C_TEST_PMU_CHECK_M +PROGRAMFILE=@TESTS@/c_programs/pmu_check_m/build/pmu_check_m_1b.hex
+UART_STRESS|C|+define+C_TEST_UART_STRESS +define+TB_MEM_LATENCY_MAX=12 +define+TB_MEM_LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/c_programs/uart_stress/build/uart_stress_1b.hex
+PAD_MUX|C|+define+C_TEST_PAD_MUX +define+PAD_HOOK +PROGRAMFILE=@TESTS@/c_programs/pad_mux/build/pad_mux_1b.hex
+IRQ_LEVEL|C|+define+C_TEST_IRQ_LEVEL +define+PAD_HOOK +PROGRAMFILE=@TESTS@/c_programs/irq_level/build/irq_level_1b.hex
+SPI_LOOPBACK|C|+define+C_TEST_SPI_LOOPBACK +PROGRAMFILE=@TESTS@/c_programs/spi_loopback/build/spi_loopback_1b.hex
+I2C_EEPROM|C|+define+C_TEST_I2C_EEPROM +PROGRAMFILE=@TESTS@/c_programs/i2c_eeprom/build/i2c_eeprom_1b.hex
+SPI1_LOOPBACK|C|+define+C_TEST_SPI1_LOOPBACK +PROGRAMFILE=@TESTS@/c_programs/spi1_loopback/build/spi1_loopback_1b.hex
+SPI2_LOOPBACK|C|+define+C_TEST_SPI2_LOOPBACK +PROGRAMFILE=@TESTS@/c_programs/spi2_loopback/build/spi2_loopback_1b.hex
+QSPI_QUAD|C|+define+C_TEST_QSPI_QUAD +PROGRAMFILE=@TESTS@/c_programs/qspi_quad/build/qspi_quad_1b.hex
+VID01_SOC|C|+define+C_TEST_VID01 +define+VID01_STAND_IN +define+VID01_CLK10 +PROGRAMFILE=@TESTS@/c_programs/vid01_soc/build/vid01_soc_1b.hex
+I2C1_EEPROM|C|+define+C_TEST_I2C1_EEPROM +PROGRAMFILE=@TESTS@/c_programs/i2c1_eeprom/build/i2c1_eeprom_1b.hex
+FP_IRQ|C|+define+C_TEST_FP_IRQ +PROGRAMFILE=@TESTS@/c_programs/fp_irq/build/fp_irq_1b.hex
+DEBUG_DMI|S|+define+ISA_TEST_ADD_SUB +define+DEBUG_DMI_INTEGRATION_TEST +define+RUNTIME_CYCLES=200000 +PROGRAMFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub.trace
+DEBUG_RESET|S|+define+ISA_TEST_ADD_SUB +define+DEBUG_RESET_INTEGRATION_TEST +define+RUNTIME_CYCLES=200000 +PROGRAMFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub.trace
+DEBUG_RESET_WIDTH|S|+define+ISA_TEST_ADD_SUB +define+DEBUG_RESET_WIDTH_TEST +define+RUNTIME_CYCLES=200000 +PROGRAMFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub.trace
+BUBBLE_SORT|C|+define+C_TEST_BUBBLE_SORT +PROGRAMFILE=@TESTS@/c_programs/bubble_sort/build/bubble_sort_1b.hex
+MATRIX|C|+define+C_TEST_MATRIX +PROGRAMFILE=@TESTS@/c_programs/matrix/build/matrix_1b.hex
+PRIME_SIEVE|C|+define+C_TEST_PRIME_SIEVE +PROGRAMFILE=@TESTS@/c_programs/prime_sieve/build/prime_sieve_1b.hex
+STRING_OPS|C|+define+C_TEST_STRING_OPS +PROGRAMFILE=@TESTS@/c_programs/string_ops/build/string_ops_1b.hex
+FPU_THROUGHPUT|C|+define+C_TEST_FPU_THROUGHPUT +PROGRAMFILE=@TESTS@/c_programs/fpu_throughput/build/fpu_throughput_1b.hex
+FLOAT_MATH|C|+define+C_TEST_FLOAT_MATH +PROGRAMFILE=@TESTS@/c_programs/float_math/build/float_math_1b.hex
+PMP_M_LOCK|C|+define+C_TEST_PMP_M_LOCK +PROGRAMFILE=@TESTS@/c_programs/pmp_m_lock/build/pmp_m_lock_1b.hex
+PMP_HI_ADDR|C|+define+C_TEST_PMP_HI_ADDR +PROGRAMFILE=@TESTS@/c_programs/pmp_hi_addr/build/pmp_hi_addr_1b.hex
+FS_DIRTY|C|+define+C_TEST_FS_DIRTY +PROGRAMFILE=@TESTS@/c_programs/fs_dirty/build/fs_dirty_1b.hex
+FP_ILLEGAL|C|+define+C_TEST_FP_ILLEGAL +PROGRAMFILE=@TESTS@/c_programs/fp_illegal/build/fp_illegal_1b.hex
+SEMIHOST_HELLO|C|+define+C_TEST_SEMIHOST_HELLO +PROGRAMFILE=@TESTS@/c_programs/semihost_hello/build/semihost_hello_1b.hex
+SEMIHOST_BADMARK|C|+define+C_TEST_SEMIHOST_HELLO_BADMARK +PROGRAMFILE=@TESTS@/c_programs/semihost_hello_badmark/build/semihost_hello_1b.hex
+CORE_CSR|C|+define+C_TEST_CORE_CSR +PROGRAMFILE=@TESTS@/c_programs/core_csr/build/core_csr_1b.hex
+SECOND_RESET|C|+define+C_TEST_FIBONACCI +define+SECOND_RESET_TEST +PROGRAMFILE=@TESTS@/c_programs/fibonacci/build/fibonacci_1b.hex
+IRQ_E2E|C|+define+C_TEST_IRQ_E2E +PROGRAMFILE=@TESTS@/c_programs/irq_e2e/build/irq_e2e_1b.hex
+SYSCTL_RESET|C|+define+C_TEST_SYSCTL_RESET +define+SYSCTL_TEST +define+RUNTIME_CYCLES=3000000 +PROGRAMFILE=@TESTS@/c_programs/sysctl_reset/build/sysctl_reset_1b.hex
+SCAN_MODE|C|+define+C_TEST_FIBONACCI +define+SCAN_TEST +PROGRAMFILE=@TESTS@/c_programs/fibonacci/build/fibonacci_1b.hex
+PERIPH_DENY|C|+define+C_TEST_PERIPH_DENY +PROGRAMFILE=@TESTS@/c_programs/periph_deny/build/periph_deny_1b.hex
+RAM_ALIAS|C|+define+C_TEST_RAM_ALIAS +PROGRAMFILE=@TESTS@/c_programs/ram_alias/build/ram_alias_1b.hex
+RESET_RELEASE|S|+define+ISA_TEST_ADD_SUB +define+DEBUG_RESET_RELEASE_TEST +PROGRAMFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub.trace
+RESET_INTEGRATION|S|+define+ISA_TEST_ADD_SUB +define+DEBUG_RESET_INTEGRATION_TEST +PROGRAMFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/arithmetic/add_sub/build/add_sub.trace
+RESET_SWEEP_DIV|C|+define+C_TEST_PRIME_SIEVE +define+DEBUG_RESET_SWEEP +define+SWEEP_FIRST_KIND=3 +define+SWEEP_LAST_KIND=3 +define+SWEEP_LAST=20 +define+SWEEP_WAIT=800000 +PROGRAMFILE=@TESTS@/c_programs/prime_sieve/build/prime_sieve_1b.hex
+RESET_SWEEP_FPU|C|+define+C_TEST_FLOAT_MATH +define+DEBUG_RESET_SWEEP +define+SWEEP_FIRST_KIND=4 +define+SWEEP_LAST_KIND=4 +define+SWEEP_LAST=20 +define+SWEEP_WAIT=800000 +PROGRAMFILE=@TESTS@/c_programs/float_math/build/float_math_1b.hex
+RESET_SWEEP_CSR|C|+define+C_TEST_CORE_CSR +define+DEBUG_RESET_SWEEP +define+SWEEP_FIRST_KIND=5 +define+SWEEP_LAST_KIND=5 +define+SWEEP_LAST=20 +define+SWEEP_WAIT=800000 +PROGRAMFILE=@TESTS@/c_programs/core_csr/build/core_csr_1b.hex
+RESET_SWEEP|C|+define+C_TEST_BUBBLE_SORT +define+DEBUG_RESET_SWEEP -defparam tb_soc.u_soc.ICACHE_SIZE_BYTE=256 -defparam tb_soc.u_soc.DCACHE_SIZE_BYTE=256 +PROGRAMFILE=@TESTS@/c_programs/bubble_sort/build/bubble_sort_1b.hex
+SPI_BOOT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT.txt +FLASH_IMAGE=@TESTS@/boot/images/good.hex +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_BAD_MAGIC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_BAD_MAGIC.txt +FLASH_IMAGE=@TESTS@/boot/images/bad_magic.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_BAD_RANGE|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_BAD_RANGE.txt +FLASH_IMAGE=@TESTS@/boot/images/bad_range.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_BAD_CRC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_BAD_CRC.txt +FLASH_IMAGE=@TESTS@/boot/images/bad_crc.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_BLANK|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_BLANK.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_FALLBACK_UART|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_FALLBACK_UART.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +UART0_SEND=@TESTS@/boot/images/good.hex +UART0_COMMAND=execute +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT.txt +EEPROM_IMAGE=@TESTS@/boot/images/good.hex +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BAD_MAGIC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BAD_MAGIC.txt +EEPROM_IMAGE=@TESTS@/boot/images/bad_magic.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BAD_RANGE|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BAD_RANGE.txt +EEPROM_IMAGE=@TESTS@/boot/images/bad_range.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BAD_CRC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BAD_CRC.txt +EEPROM_IMAGE=@TESTS@/boot/images/bad_crc.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BLANK|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BLANK.txt +EEPROM_IMAGE=@TESTS@/boot/images/blank.hex +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_NO_DEVICE|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_NO_DEVICE.txt +EEPROM_ABSENT +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_FALLBACK_UART|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_FALLBACK_UART.txt +EEPROM_IMAGE=@TESTS@/boot/images/blank.hex +UART0_SEND=@TESTS@/boot/images/good.hex +UART0_COMMAND=execute +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+UART_BOOT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=0 +BOOT_EXPECT=@TESTS@/boot/expect/UART_BOOT.txt +UART0_SEND=@TESTS@/boot/images/good.hex +UART0_COMMAND=execute +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+UART_BOOT_GARBAGE|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=0 +BOOT_EXPECT=@TESTS@/boot/expect/UART_BOOT_GARBAGE.txt +UART0_SEND=@TESTS@/boot/images/garbage_good.hex +UART0_COMMAND=execute +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+UART_BOOT_BAD_CRC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=0 +BOOT_EXPECT=@TESTS@/boot/expect/UART_BOOT_BAD_CRC.txt +UART0_SEND=@TESTS@/boot/images/bad_crc.hex +STOP_AFTER_READY=2 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+JTAG_PARK|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=3 +BOOT_EXPECT=@TESTS@/boot/expect/JTAG_PARK.txt +STOP_CYCLE=60000 +PARK_LO=7fff0000 +PARK_HI=7fffffff +PARK_SPAN=64 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_NOT_READY|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_NOT_READY.txt +FLASH_IMAGE=@TESTS@/boot/images/good.hex +FLASH_NOT_READY_NS=300000 +MIN_IGNORED_FRAMES=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_DEEP_PD|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_DEEP_PD.txt +FLASH_IMAGE=@TESTS@/boot/images/good.hex +FLASH_DEEP_PD +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BUSY|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BUSY.txt +EEPROM_IMAGE=@TESTS@/boot/images/good.hex +EEPROM_BUSY_NS=200000 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_BUSY_TOO_LONG|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_BUSY_TOO_LONG.txt +EEPROM_IMAGE=@TESTS@/boot/images/good.hex +EEPROM_BUSY_NS=800000 +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SPI_BOOT_ROMLAT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SPI_BOOT_ROMLAT.txt +FLASH_IMAGE=@TESTS@/boot/images/good.hex -defparam tb_soc.u_soc.u_boot_rom.LATENCY_MAX=3 -defparam tb_soc.u_soc.u_boot_rom.LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+I2C_BOOT_ROMLAT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=2 +BOOT_EXPECT=@TESTS@/boot/expect/I2C_BOOT_ROMLAT.txt +EEPROM_IMAGE=@TESTS@/boot/images/good.hex -defparam tb_soc.u_soc.u_boot_rom.LATENCY_MAX=3 -defparam tb_soc.u_soc.u_boot_rom.LATENCY_RAND=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+UART_BOOT_ROMLAT|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=0 +BOOT_EXPECT=@TESTS@/boot/expect/UART_BOOT_ROMLAT.txt +UART0_SEND=@TESTS@/boot/images/good.hex +UART0_COMMAND=execute -defparam tb_soc.u_soc.u_boot_rom.LATENCY_MAX=2 -defparam tb_soc.u_soc.u_boot_rom.LATENCY_RAND=0 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SD_BOOT_SDHC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SD_BOOT_SDHC.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +SD_IMAGE=@TESTS@/boot/images/good.hex +SD_MIN_READS=2 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SD_BOOT_SDSC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SD_BOOT_SDSC.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +SD_IMAGE=@TESTS@/boot/images/good.hex +SD_SDSC +SD_MIN_READS=2 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SD_BOOT_NO_CARD|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SD_BOOT_NO_CARD.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +SD_ABSENT +SD_MAX_CMDS=0 +UART0_SEND=@TESTS@/boot/images/good.hex +UART0_COMMAND=execute +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SD_BOOT_FLASH_FIRST|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SD_BOOT_FLASH_FIRST.txt +FLASH_IMAGE=@TESTS@/boot/images/good.hex +SD_IMAGE=@TESTS@/boot/images/good.hex +SD_MAX_CMDS=0 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+SD_BOOT_BAD_CRC|C|+define+SIM_BOOT_ROM_LOADER +define+BOOT_MODE=1 +BOOT_EXPECT=@TESTS@/boot/expect/SD_BOOT_BAD_CRC.txt +FLASH_IMAGE=@TESTS@/boot/images/blank.hex +SD_IMAGE=@TESTS@/boot/images/bad_crc.hex +SD_MIN_READS=1 +STOP_AFTER_READY=1 +PROGRAMFILE=@TESTS@/boot/blank_ram_1b.hex
+PMP_ON|C|+define+C_TEST_PMP_CHECK +PROGRAMFILE=@TESTS@/c_programs/pmp_check/build/pmp_check_1b.hex
+BIG_RAM|S|+define+ISA_TEST_LOAD_STORE +define+SOC_RAM_SIM_SIZE_BITS=26 +PROGRAMFILE=@TESTS@/isa/base_integer/load_store/build/load_store_1b.hex +TRACEFILE=@TESTS@/isa/base_integer/load_store/build/load_store.trace
+MULTI_IMAGE|C|+define+C_TEST_MULTI_IMAGE +RAMIMAGE1=@TESTS@/c_programs/multi_image/blob/blob_1b.hex +RAMOFFSET1=00300000 +PROGRAMFILE=@TESTS@/c_programs/multi_image/build/multi_image_1b.hex

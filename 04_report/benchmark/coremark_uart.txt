@@ -1,0 +1,23 @@
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 3012607
+Total time (secs): 0.006025
+Iterations/Sec   : 1659.692087
+NOTE: built with MINIMUM_RUNTIME=0, so the run length check above is off.
+      The CRCs validate the core; Iterations/Sec measures THIS run and is
+      NOT a reportable CoreMark 1.0 score - that needs a 10 second run.
+Iterations       : 10
+Compiler version : GCC15.1.0
+Compiler flags   : -O3 -funroll-loops -fpeel-loops -fgcse-sm -fgcse-las
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0xfcaf
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 1659.692087 / GCC15.1.0 -O3 -funroll-loops -fpeel-loops -fgcse-sm -fgcse-las / STACK
+
+
+
+

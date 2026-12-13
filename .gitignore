@@ -1,0 +1,9 @@
+03_sim/out/
+02_test/**/build/*
+!02_test/boot/uart_bootloader/build/*
+*.shm/
+*.vcd
+*.fsdb
+xcelium.d/
+xrun.history
+*.log

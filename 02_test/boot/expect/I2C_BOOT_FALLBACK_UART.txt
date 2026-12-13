@@ -1,0 +1,9 @@
++ MARS boot mode: I2C EEPROM
++ MARS bootloader error: I2C EEPROM header invalid or blank
++ MARS bootloader fallback: UART loader
++ MARS bootloader ready: send 20-byte header and payload
++ MARS bootloader success: payload received and CRC-32 passed
++ MARS bootloader command: type execute or verify
++ MARS bootloader execute: jumping to entry address
++ I2C-BOOT: PASS boot_mode=2 crc32=0x4f8c51fb
+! loaded from

@@ -1,0 +1,5 @@
++ MARS bootloader ready: send 20-byte header and payload
++ MARS bootloader error: payload CRC-32 mismatch
++ MARS bootloader ready: send 20-byte header and payload
+! success
+! PASS

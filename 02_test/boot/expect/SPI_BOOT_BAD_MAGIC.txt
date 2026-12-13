@@ -1,0 +1,9 @@
++ MARS boot mode: SPI flash
++ MARS bootloader error: SPI flash header invalid or blank
++ MARS boot mode: microSD card
++ MARS bootloader error: microSD card no response
++ MARS bootloader fallback: UART loader
++ MARS bootloader ready: send 20-byte header and payload
+! jumping to entry address
+! PASS
+! success

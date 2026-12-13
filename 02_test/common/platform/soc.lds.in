@@ -1,0 +1,92 @@
+/* soc.lds.in : BK-Forge SoC test support */
+OUTPUT_ARCH("riscv")
+
+ENTRY(_start)
+
+MEMORY
+{
+
+    IMEM (rx)  : ORIGIN = @IMEM_ORIGIN@, LENGTH = @IMEM_LENGTH@
+
+    DMEM (rwx) : ORIGIN = @DMEM_ORIGIN@, LENGTH = @DMEM_LENGTH@
+}
+
+_stack_size = @STACK_SIZE@;
+
+SECTIONS
+{
+
+    .startup : ALIGN(4)
+    {
+        KEEP(*(.text.init))
+    } > IMEM
+
+    .text : ALIGN(4)
+    {
+        _text_start = .;
+        *(.text.unlikely .text.unlikely.*)
+        *(.text.startup .text.startup.*)
+        *(.text .text.*)
+        *(.init)
+        *(.fini)
+        . = ALIGN(4);
+        _text_end = .;
+    } > IMEM
+
+    .rodata : ALIGN(4)
+    {
+        *(.rodata .rodata.*)
+        *(.rodata1)
+        *(.srodata.cst16) *(.srodata.cst8) *(.srodata.cst4) *(.srodata.cst2)
+        *(.srodata .srodata.*)
+        *(.gcc_except_table .gcc_except_table.*)
+        . = ALIGN(4);
+    } > IMEM
+
+    .data : ALIGN(4)
+    {
+        _data_start = .;
+
+        *(.sdata .sdata.* .sdata2 .sdata2.*)
+
+        *(.data .data.*)
+        . = ALIGN(4);
+        _data_end = .;
+    } > DMEM
+
+    _data_lma = LOADADDR(.data);
+
+    PROVIDE(__global_pointer$ = _data_start + 0x800);
+
+    .bss (NOLOAD) : ALIGN(4)
+    {
+        _bss_start = .;
+        *(.sbss .sbss.* .scommon)
+        *(.bss .bss.*)
+        *(COMMON)
+        . = ALIGN(4);
+        _bss_end = .;
+    } > DMEM
+
+    . = ALIGN(16);
+    _heap_start = .;
+    _end        = .;
+    PROVIDE(end = _end);
+
+    _stack_limit = ORIGIN(DMEM) + LENGTH(DMEM) - _stack_size;
+    _stack_top   = ORIGIN(DMEM) + LENGTH(DMEM);
+
+    ASSERT(_end <= _stack_limit,
+           "DMEM overflow: .data + .bss have grown into the stack reservation")
+
+    /DISCARD/ :
+    {
+        *(.note*)
+        *(.comment*)
+        *(.riscv.attributes)
+        *(.eh_frame*)
+        *(.iplt*) *(.igot*)
+        *(.rel*)  *(.rela*)
+        *(.debug) *(.stab*) *(.stabstr*)
+    }
+}

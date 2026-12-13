@@ -1,0 +1,11 @@
++ MARS boot mode: SPI flash
++ MARS bootloader error: SPI flash header invalid or blank
++ MARS boot mode: microSD card
++ MARS bootloader error: microSD card no response
++ MARS bootloader fallback: UART loader
++ MARS bootloader ready: send 20-byte header and payload
++ MARS bootloader success: payload received and CRC-32 passed
++ MARS bootloader command: type execute or verify
++ MARS bootloader execute: jumping to entry address
++ SPI-BOOT: PASS boot_mode=1 crc32=0x4f8c51fb
+! loaded from

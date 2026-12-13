@@ -1,0 +1,15 @@
+PROGRAM_NAME := fpu_throughput
+PLATFORM := 1
+SRC_MODE := all
+EXT := imafc
+ZICSR := 1
+OPT := -O2
+EXTRA_OPT :=
+PROG_START := 0x80002000
+PADSIZE := 512k
+IMEM_ORIGIN := 0x80002000
+IMEM_LENGTH := 248k
+DMEM_ORIGIN := 0x80040000
+DMEM_LENGTH := 512k
+SB_PKG := 0
+include ../../common/test_common.mk

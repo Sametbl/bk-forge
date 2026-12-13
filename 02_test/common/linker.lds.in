@@ -1,0 +1,48 @@
+/* linker.lds.in : BK-Forge SoC test support */
+OUTPUT_ARCH("riscv")
+
+ENTRY(_start)
+
+MEMORY
+{
+    IMEM (rx)  : ORIGIN = @IMEM_ORIGIN@, LENGTH = @IMEM_LENGTH@
+    DMEM (rwx) : ORIGIN = @DMEM_ORIGIN@, LENGTH = @DMEM_LENGTH@
+}
+
+SECTIONS
+{
+    . = 0x00000000;
+    .startup :
+    {
+        build/src/@STARTUP_OBJ@.o(.text)
+    } > IMEM
+
+    .text :
+    {
+        *(.text)
+    } > IMEM
+
+    .data :
+    {
+        . = 0x00000000;
+        *(.data)
+    } > DMEM
+
+    .rodata :
+    {
+        . = @RODATA_ORIGIN@;
+        . = ALIGN(4);
+        FILL(0xFF);
+    } > DMEM
+
+    /DISCARD/ :
+    {
+        *(.note*);
+        *(.iplt*);
+        *(.igot*);
+        *(.rel*);
+        *(.comment);
+        *(.riscv.attributes);
+        *(.debug);
+    }
+}
