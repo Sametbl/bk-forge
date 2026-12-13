@@ -22,6 +22,7 @@ This repository holds the RTL, the SoC testbench and the test programs for revie
 | Dhrystone 2.1 | 1.59 DMIPS/MHz |
 | Embench-IoT | cycle counts in `04_report/benchmark/embench.csv` |
 | Synthesis (core only, SMIC 28 nm, ss corner) | about 688 MHz, 133,480 um^2 cell area |
+| FPGA prototype (DE10, Cyclone V 5CSXFC6) | 34,631 ALMs (83 %), 401 RAM blocks, Fmax 18.96 MHz |
 
 Benchmarks were simulated with GCC 15.1 `-O3` and zero memory latency. Reports are in `04_report/`.
 
@@ -33,7 +34,7 @@ Benchmarks were simulated with GCC 15.1 `-O3` and zero memory latency. Reports a
 | `01_bench/` | SoC testbench, device models and bus checkers, file list `01_bench/bench.f` |
 | `02_test/` | Test programs, prebuilt images, build script |
 | `03_sim/` | `run.sh` and the case list |
-| `04_report/` | Synthesis reports and benchmark output |
+| `04_report/` | Synthesis, FPGA (Quartus) and benchmark reports |
 
 ## Running
 
