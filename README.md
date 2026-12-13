@@ -14,6 +14,7 @@ This repository holds the RTL, the SoC testbench and the test programs for revie
   system control with watchdog
 - **Boot:** from UART, SPI flash (with microSD fallback), I2C EEPROM, or held for JTAG
 
+
 ## Benchmarks
 
 | Benchmark | Result |
