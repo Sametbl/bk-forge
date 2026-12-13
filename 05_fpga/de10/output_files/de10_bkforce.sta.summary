@@ -1,0 +1,293 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'VGA_DAC_CLK'
+Slack : 7.037
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : 12.685
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'SOC_CLK'
+Slack : 27.245
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'VGA_PIXEL_CLK'
+Slack : 33.191
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Setup 'JTAG_TCK'
+Slack : 47.781
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'SOC_CLK'
+Slack : 0.212
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'JTAG_TCK'
+Slack : 0.219
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'VGA_PIXEL_CLK'
+Slack : 0.350
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.893
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'VGA_DAC_CLK'
+Slack : 18.535
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'SOC_CLK'
+Slack : 70.944
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'JTAG_TCK'
+Slack : 97.998
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Removal 'SOC_CLK'
+Slack : 0.878
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Removal 'JTAG_TCK'
+Slack : 1.028
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.668
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'VGA_PIXEL_CLK'
+Slack : 18.984
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'SOC_CLK'
+Slack : 38.803
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'JTAG_TCK'
+Slack : 49.071
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'VGA_DAC_CLK'
+Slack : 7.197
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : 12.816
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'SOC_CLK'
+Slack : 28.253
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'VGA_PIXEL_CLK'
+Slack : 33.397
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'JTAG_TCK'
+Slack : 47.846
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'SOC_CLK'
+Slack : 0.200
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'JTAG_TCK'
+Slack : 0.205
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'VGA_PIXEL_CLK'
+Slack : 0.325
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.831
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'VGA_DAC_CLK'
+Slack : 18.514
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'SOC_CLK'
+Slack : 71.188
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'JTAG_TCK'
+Slack : 98.078
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Removal 'SOC_CLK'
+Slack : 0.808
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Removal 'JTAG_TCK'
+Slack : 0.964
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.649
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'VGA_PIXEL_CLK'
+Slack : 18.981
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'SOC_CLK'
+Slack : 38.821
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'JTAG_TCK'
+Slack : 49.070
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'VGA_DAC_CLK'
+Slack : 10.045
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : 15.442
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'VGA_PIXEL_CLK'
+Slack : 35.423
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'SOC_CLK'
+Slack : 47.541
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'JTAG_TCK'
+Slack : 49.166
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'JTAG_TCK'
+Slack : 0.131
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'SOC_CLK'
+Slack : 0.131
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'VGA_PIXEL_CLK'
+Slack : 0.203
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.477
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'VGA_DAC_CLK'
+Slack : 18.894
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'SOC_CLK'
+Slack : 74.521
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'JTAG_TCK'
+Slack : 98.699
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Removal 'SOC_CLK'
+Slack : 0.504
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Removal 'JTAG_TCK'
+Slack : 0.564
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.653
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'VGA_PIXEL_CLK'
+Slack : 18.837
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'SOC_CLK'
+Slack : 38.972
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'JTAG_TCK'
+Slack : 48.865
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'VGA_DAC_CLK'
+Slack : 10.377
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : 15.666
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'VGA_PIXEL_CLK'
+Slack : 35.905
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'JTAG_TCK'
+Slack : 49.364
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'SOC_CLK'
+Slack : 50.867
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'SOC_CLK'
+Slack : 0.117
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'JTAG_TCK'
+Slack : 0.121
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'VGA_PIXEL_CLK'
+Slack : 0.183
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.414
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'VGA_DAC_CLK'
+Slack : 18.890
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'SOC_CLK'
+Slack : 74.876
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'JTAG_TCK'
+Slack : 98.827
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Removal 'SOC_CLK'
+Slack : 0.460
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Removal 'JTAG_TCK'
+Slack : 0.511
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : 8.630
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'VGA_PIXEL_CLK'
+Slack : 18.880
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'SOC_CLK'
+Slack : 38.975
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'JTAG_TCK'
+Slack : 48.836
+TNS   : 0.000
+
+------------------------------------------------------------

@@ -35,7 +35,7 @@ Benchmarks were simulated with GCC 15.1 `-O3` and zero memory latency. Reports a
 | `02_test/` | Test programs, prebuilt images, build script |
 | `03_sim/` | `run.sh` and the case list |
 | `04_report/` | Synthesis, FPGA (Quartus) and benchmark reports |
-| `05_fpga/de10/` | DE10 (Cyclone V) Quartus 18.1 project, board wrapper, memory cells and bitstream (`output/de10_bkforge.sof`) |
+| `05_fpga/de10/` | DE10 (Cyclone V) Quartus 18.1 project, board wrapper, memory cells, bitstream and Quartus reports (`output_files/`) |
 
 ## Running
 
